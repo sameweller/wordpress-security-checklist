@@ -46,3 +46,13 @@ The checks I run to keep a WordPress site safe, from first install to monthly ma
 5. Update everything, then monitor closely for two weeks
 
 Prevention is mostly boring habits done on time. That is exactly why it works.
+
+## Verification steps
+
+After hardening, confirm the changes took effect:
+
+- Visit the site logged out and confirm HTTPS loads with no warnings
+- Try the old admin username and confirm it no longer exists
+- Check that /wp-admin redirects to login and login attempts are limited
+- Confirm a fresh backup completed and is stored off the server
+- Review the security plugin log for blocked attempts
